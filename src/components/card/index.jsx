@@ -16,7 +16,7 @@ function Card() {
                   <h5 className="card-title">{product.title}</h5>
                   <p className="card-text">{product.desc}</p>
                   <p className="card-text">{product.price}</p>
-                  <Link to={"/product/"+myindex} className="btn btn-primary">
+                  <Link to={"/mycard/product/"+myindex} className="btn btn-primary">
                     View details
                   </Link>                
                   </div>

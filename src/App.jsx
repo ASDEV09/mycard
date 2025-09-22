@@ -8,8 +8,8 @@ function App() {
     <>
     <Router>
       <Routes>
-        <Route path="/" element={<Card />} />
-        <Route path="/product/:id" element={<ProductDetailed />} />
+        <Route path="/mycard" element={<Card />} />
+        <Route path="/mycard/product/:id" element={<ProductDetailed />} />
       </Routes>
     </Router>
     </>
